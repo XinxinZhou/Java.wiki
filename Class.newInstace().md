@@ -1,5 +1,5 @@
 Class.newInstance() 只能调用无参构造器，所以Class必须要有无参构造器。
-class Toy {
+`class Toy {
 //	Toy() {	}
 	Toy(int i) { }
 	
@@ -39,4 +39,4 @@ public class Practice {
 }
 
 Exception in thread "main" java.lang.NullPointerException
-	at Practice.main(Practice.java:36) //obj没法初始化
+	at Practice.main(Practice.java:36) //obj没法初始化`
