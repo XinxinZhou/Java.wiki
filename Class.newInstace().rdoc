@@ -12,7 +12,7 @@ Class.newInstance() 只能调用无参构造器，所以Class必须要有无参�
   
   public class Practice {
   	static void printInfo(Class cc) {
-  		System.out.println("Class name: " + cc.getName() + " is interface? [" + cc.isInterface() +                                          "]");
+  		System.out.println("Class name: " + cc.getName() + " is interface? [" + cc.isInterface() + "]");
   	}
   	public static void main(String[] args) {
   
