@@ -1,7 +1,7 @@
 Class.newInstance() 只能调用无参构造器，所以Class必须要有无参构造器。
- * 测试RTTI
+   测试RTTI
    class Toy {
- * //	Toy() {	}
+  //	Toy() {	}
  *	Toy(int i) { }
  *	
  *}
