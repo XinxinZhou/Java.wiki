@@ -29,3 +29,10 @@
 		System.out.println(cc.getSimpleName());
 		System.out.println(cc.getSuperclass());
  }
+
+Console:
+char[]
+char[]
+class java.lang.Object
+
+which means char[] extends Class Object, and itself should be an Object.
