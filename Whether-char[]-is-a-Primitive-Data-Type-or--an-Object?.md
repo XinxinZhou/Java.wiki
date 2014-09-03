@@ -1,4 +1,5 @@
-   
+   Thinking in Java.
+
    static boolean objCheck(char[] c) {
 		try {
 			if(c.getClass().newInstance() != null)
