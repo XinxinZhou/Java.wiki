@@ -69,8 +69,8 @@ Class.forName("").newInstance()返回的是object
   
     public static <T> List<T> coffeeList(T... args) {
         	  	List<T> result = new ArrayList<T>();
-	  	for(T item : args) {
-	  		result.add(item);
+	        	for(T item : args) {
+	    		result.add(item);
   		}
   		return result;
   	}
