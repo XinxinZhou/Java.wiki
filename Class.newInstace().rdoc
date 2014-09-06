@@ -68,9 +68,9 @@ Class.forName("").newInstance()返回的是object
   class Breve extends Coffee {}
   
     public static <T> List<T> coffeeList(T... args) {
-        	  	List<T> result = new ArrayList<T>();
-	        	for(T item : args) {
-	    		result.add(item);
+                  List<T> result = new ArrayList<T>();
+                  for(T item : args) {
+                    result.add(item);
   		}
   		return result;
   	}
@@ -82,7 +82,7 @@ Class.forName("").newInstance()返回的是object
        //List<Coffee> coffees = coffeeList(Latte.class, Mocha.class);
        List<Class<? extends Coffee>> coffees = coffeeList(Latte.class, Mocha.class);
        List<Object> coffees = coffeeList(Latte.class.newInstance(), Mocha.class);
-	}
+        }
 
      Latte.class.getClass();//=  java.lang.Class
      Latte.class;// = Latte
