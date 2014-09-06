@@ -49,42 +49,42 @@ Class.forName("").newInstance()返回的是object
 通过使用Class的newInstance()方法是实现“虚拟构造器”的一种途径，用来创建Class的实例，得到的是((*Object引用*))，但是引用时指向Letter对象。使用newInstance()来创建的类，必须带有默认的构造器。（而通过反射API，可以用任意的构造器来动态的创建类的对象）。
 
 
- interface Generator<T> {
-	T next();
-}
+  interface Generator<T> {
+        	  T next();
+  }
 
-class Coffee {
-	private static long counter = 0;
-	private final long id = counter++;
-	public String toString() {
-		return getClass().getSimpleName() + " " + id;
+  class Coffee {
+  	private static long counter = 0;
+  	private final long id = counter++;
+  	public String toString() {
+  		return getClass().getSimpleName() + " " + id;
+  	}
+  }
+
+  class Latte extends Coffee {}
+  class Mocha extends Coffee {}
+  class Cappuccino extends Coffee {}
+  class Americano extends Coffee {}
+  class Breve extends Coffee {}
+  
+    public static <T> List<T> coffeeList(T... args) {
+        	  	List<T> result = new ArrayList<T>();
+	  	for(T item : args) {
+	  		result.add(item);
+  		}
+  		return result;
+  	}
+
+    public static void main(String[] args) throws InstantiationException, IllegalAccessException {
+       List<Coffee> coffees = coffeeList(Latte.class.newInstance(), Mocha.class.newInstance());
+        		  System.out.println(coffees);
+       //-cannot compile. 
+       //List<Coffee> coffees = coffeeList(Latte.class, Mocha.class);
+       List<Class<? extends Coffee>> coffees = coffeeList(Latte.class, Mocha.class);
+       List<Object> coffees = coffeeList(Latte.class.newInstance(), Mocha.class);
 	}
-}
 
-class Latte extends Coffee {}
-class Mocha extends Coffee {}
-class Cappuccino extends Coffee {}
-class Americano extends Coffee {}
-class Breve extends Coffee {}
-
-  public static <T> List<T> coffeeList(T... args) {
-		List<T> result = new ArrayList<T>();
-		for(T item : args) {
-			result.add(item);
-		}
-		return result;
-	}
-
-  public static void main(String[] args) throws InstantiationException, IllegalAccessException {
-     List<Coffee> coffees = coffeeList(Latte.class.newInstance(), Mocha.class.newInstance());
-		  System.out.println(coffees);
-     //-cannot compile. 
-     //List<Coffee> coffees = coffeeList(Latte.class, Mocha.class);
-     List<Class<? extends Coffee>> coffees = coffeeList(Latte.class, Mocha.class);
-     List<Object> coffees = coffeeList(Latte.class.newInstance(), Mocha.class);
-	}
-
-   Latte.class.getClass();//=  java.lang.Class
-   Latte.class;// = Latte
-   Latte.class.newInstance();// = Latte 
-   Latte.class.getClass().newInstance();//--cannot compile. Can not call newInstance() on the Class for java.lang.Class
+     Latte.class.getClass();//=  java.lang.Class
+     Latte.class;// = Latte
+     Latte.class.newInstance();// = Latte 
+     Latte.class.getClass().newInstance();//--cannot compile. Can not call newInstance() on the Class for            java.lang.Class
