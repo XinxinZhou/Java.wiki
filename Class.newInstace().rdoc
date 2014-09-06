@@ -46,7 +46,7 @@ Class.newInstance() 只能调用无参构造器，所以Class必须要有无参�
 
 Class.forName("")返回的是类
 Class.forName("").newInstance()返回的是object
-通过使用Class的newInstance()方法是实现“虚拟构造器”的一种途径，用来创建Class的实例，得到的是((*Object引用*))，但是引用时指向Letter对象。使用newInstance()来创建的类，必须带有默认的构造器。（而通过反射API，可以用任意的构造器来动态的创建类的对象）。
+通过使用Class的newInstance()方法是实现“虚拟构造器”的一种途径，用来创建Class的实例，得到的是“Object引用”，但是引用时指向某个类的对象。使用newInstance()来创建的类，必须带有默认的构造器。（而通过反射API，可以用任意的构造器来动态的创建类的对象）。
 
 
   interface Generator<T> {
