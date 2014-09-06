@@ -77,7 +77,7 @@ Class.forName("").newInstance()返回的是object
 
     public static void main(String[] args) throws InstantiationException, IllegalAccessException {
        List<Coffee> coffees = coffeeList(Latte.class.newInstance(), Mocha.class.newInstance());
-        		  System.out.println(coffees); //newinstance返回值不是精确类型，只是object，所以可以实现多 态，编译器能识别其基类(coffee)? 
+        		  System.out.println(coffees); //newinstance返回值不是精确类型，只是object，所以可以实现多态，编译器能识别其基类(coffee)? 
        //-cannot compile. 
        //List<Coffee> coffees = coffeeList(Latte.class, Mocha.class);
        List<Class<? extends Coffee>> coffees = coffeeList(Latte.class, Mocha.class);
