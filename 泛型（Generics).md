@@ -25,6 +25,7 @@
 注意这里的 <T> T，前部分 <T> 是定义泛型方法的类型参数，后部 T 是该方法的返回值。
       (
           public <T> void f(T x);
+
           public static <T> T reduce(Iterable<T> seq, Combiner<T> combiner);
       )
 
