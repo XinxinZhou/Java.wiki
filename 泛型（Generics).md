@@ -8,7 +8,7 @@
  * 泛型方法示例
  * @author Unmi
  */
- public class ArrayAlg {
+      public class ArrayAlg {
  //这个就是在普通类 ArrayAlg 中定义的泛型方法
  public static <T> T getMiddle(T[] a){
  return a[a.length/2];
