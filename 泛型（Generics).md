@@ -2,6 +2,31 @@
 
 元组还是个比较使用的工具, 如ArrayList<Tuple<String,Integer,Boolean>>
 
+泛型方法:
+
+/**
+* 泛型方法示例
+* @author Unmi
+*/
+public class ArrayAlg {
+//这个就是在普通类 ArrayAlg 中定义的泛型方法
+public static <T> T getMiddle(T[] a){
+return a[a.length/2];
+}
+public static void main(String[] args) {
+String[] names = {"Fantasia","Unmi","Kypfos"};
+//String middle = ArrayAlg.<String>getMiddle(names);
+//上面那样写是可以，编译器可推断出要调用的方法，所以省去<String>
+String middle = ArrayAlg.getMiddle(names);
+System.out.println(middle);
+}
+}
+注意这里的 <T> T，前部分 <T> 是定义泛型方法的类型参数，后部 T 是该方法的返回值。
+(
+    public <T> void f(T x);
+    public static <T> T reduce(Iterable<T> seq, Combiner<T> combiner);
+)
+
 无法创建泛型数组，一般用ArrayList，容器不适用通常的多态(向上转型等).
 
 泛型的类型信息会被编译器擦除。
