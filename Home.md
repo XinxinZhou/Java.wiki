@@ -1,1 +1,2 @@
-Welcome to the Java wiki!
+
+http://docs.oracle.com/javase/8/docs/api/
