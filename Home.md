@@ -24,6 +24,8 @@ private：除了包含这个成员的类外，其他任何类都无法访问这�
 * 	`class Task extends TimerTask {`
 * 		`public void run() {`
 * 			`System.out.println("1234567");`
+                       //  System.gc();
+                       //  或者 System.exit(0); 才能终止timer，否则不知道要等多久
 * 		`}`
 * 	`}	  `
 * `}`
