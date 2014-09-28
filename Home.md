@@ -29,28 +29,3 @@ private：除了包含这个成员的类外，其他任何类都无法访问这�
 * 		`}`
 * 	`}	  `
 * `}`
-
-//JDK1.7 有效
-public synchronized void increment() {
-		lock.lock();
-		try {
-			p.incrementX();
-			p.incrementY();
-			store(getPair());
-		} finally {
-			lock.unlock();
-		}
-	}
-//JDK1.7 无效
-	public void increment() {
-		Pair temp;
-		lock.lock();
-	try {
-		p.incrementX();
-		p.incrementY();
-		temp = getPair();
-	} finally {
-		lock.unlock();
-	}
-	store(temp);
-	}
