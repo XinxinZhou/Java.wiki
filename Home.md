@@ -12,3 +12,18 @@ private：除了包含这个成员的类外，其他任何类都无法访问这�
 对于类访问权限来说，
 仅有两个选择：包访问权限或public。
 类既不可以是private的，也不可以是protected的，但内部类是个特例，一个内部类可以是private或protected的。
+
+**内部类**
+* `public class TimerTest {`
+* 	`public static void main(String args[]) {`
+* 		`Timer timer = new Timer();`
+* 		`TimerTest timertest = new TimerTest();`
+* 		`TimerTest.Task task = timertest.new Task();`
+* 		`timer.schedule(task, 600);`
+* 	`}`
+* 	`class Task extends TimerTask {`
+* 		`public void run() {`
+* 			`System.out.println("1234567");`
+* 		`}`
+* 	`}	  `
+* `}`
