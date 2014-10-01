@@ -37,3 +37,5 @@ main() 处理建立server的所有细节. 当你服务RMI对象时， 你的代�
 创建并安装一个支持RMI的security manager. 目前Javali只有一个RMISecurityManager是支持RMI的。
 创建remote object的一个或者多个实例。(上例中的PerfectTime pt = new PerfectTime();)
 用RMI remote object registry注册至少一个远程对象。一个远程对象可以包含能够生成对其他远程对象的引用的方法，而这种方式允许客户端只需去registry一次，去获取第一个远程对象。
+
+Setting up the registry
