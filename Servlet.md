@@ -16,4 +16,12 @@ to receive and process the data.
 Because servlets provide an excellent solution for server-side programming support,
 they are one of the most popular reasons for moving to Java. 
 
-The basic servlet
+**The basic servlet**
+* `public interface Servlet {`
+*  `public void init(ServletConfig config) throws ServletException;`
+*  `public ServletConfig getServletConfig();`
+*  `public void service(ServletRequest req, ServletResponse res)`
+*  `throws ServletException, IOException;`
+*  `public String getServletInfo();`
+*  `public void destroy();`
+* `}`
