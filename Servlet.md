@@ -12,3 +12,8 @@ It would be ideal to go to a completely Java-based solution to this problem—an
 applet on the client side to validate and send the data, and a servlet on the server side
 to receive and process the data. 
 最理想的方式就是在客户端建立一个applet验证并发送数据，在服务端建立一个servlet接受并处理数据。
+
+Because servlets provide an excellent solution for server-side programming support,
+they are one of the most popular reasons for moving to Java. 
+
+The basic servlet
