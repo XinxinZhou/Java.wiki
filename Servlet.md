@@ -25,3 +25,6 @@ they are one of the most popular reasons for moving to Java.
 *  `public String getServletInfo();`
 *  `public void destroy();`
 * `}`
+
+The HttpServlet class is an extension of GenericServlet and is designed specifically to handle the HTTP protocol— HttpServlet is the one that you’ll use most of the time.
+
