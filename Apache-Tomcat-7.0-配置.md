@@ -77,4 +77,5 @@ net stop 服务名
 
 ***
 
-启动apacheTomcat服务. 在eclipse里添加tomcat路径，新建一个server，即可
+启动apacheTomcat服务. 在eclipse里添加tomcat路径，新建一个server，即可。
+在eclipse里运行tomcat时，不可在外部再运行tomcat.
