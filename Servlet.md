@@ -1,3 +1,5 @@
+Servlet需要的包在apache tomcat安装路径下的conf文件夹中。
+
 Traditionally, the way to handle a problem such as allowing an Internet client to
 update a database is to create an HTML page with text fields and a “submit” button.
 The user types the appropriate information into the text fields and presses the
@@ -39,7 +41,7 @@ that was entered when the client first entered your Web site, and which should n
 The Session class of the servlet API uses the Cookie class to do its work. However, all the Session object needs is some kind of unique identifier stored on the client and passed to the server. Web sites may also use the other types of session tracking but these mechanisms will be more difficult to implement as they are not encapsulated
 into the servlet API (that is, you must write them by hand to deal with the situation when the client has disabled cookies). （服务端API的session类用cookie类来实现这些工作。然而，seesion对象需要的是一些存在于客户端并传递到服务端的独一无二的标示符.）
 
-在eclipse里新建servlet项目，会自动生成构造函数, doGet(), doPost()函数. doGe()里可以添加语句输出内容到页面上，例如:
+在eclipse里新建servlet项目，会自动生成构造函数, doGet(), doPost()函数. doGet()里可以添加语句输出内容到页面上，例如:
 * `protected void doGet(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException`
 *  `{`
 * 	`// TODO Auto-generated method stub`
@@ -53,3 +55,4 @@ into the servlet API (that is, you must write them by hand to deal with the situ
 *         `out.print("</h1></BODY>");`
 *         `out.close();`
 * `}`
+
