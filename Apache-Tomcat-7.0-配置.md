@@ -79,3 +79,10 @@ net stop 服务名
 
 启动apacheTomcat服务. 在eclipse里添加tomcat路径，新建一个server，即可。
 在eclipse里运行tomcat时，不可在外部再运行tomcat.
+
+注意开机不要自启tomcat.
+(严重: Error starting endpoint  
+java.lang.Exception: Socket bind failed: [730048] ?????????×???(Э?é/???????/???)????í??  
+ at org.apache.tomcat.util.net.AprEndpoint.init(AprEndpoint.java:649)  
+ at org.apache.tomcat.util.net.AprEndpoint.start(AprEndpoint.java:756)) 
+常见错误，即开启了外部tomcat再启动eclipse内部tomcat，端口被占用。
