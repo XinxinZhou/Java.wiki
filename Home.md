@@ -1,4 +1,7 @@
 http://docs.oracle.com/javase/8/docs/api/
+Java中，对象赋值 = 复制， 指向同一个内存地址。
+A a1 = new A(); // a1是对象引用， new A()是对象.
+A a2 = a1; // a2与a1指向同一个对象.
 
 java中，接口内定义的所有方法都是public
 
